@@ -1,0 +1,8 @@
+{
+  "name": "coasim",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "dev": "python -m http.server 5500"
+  }
+}
