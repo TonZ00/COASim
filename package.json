@@ -1,6 +1,9 @@
 {
   "name": "coasim",
   "private": true,
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "build": "node build.js",
     "dev": "python -m http.server 5500"
