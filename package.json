@@ -2,7 +2,7 @@
   "name": "coasim",
   "private": true,
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "scripts": {
     "build": "node build.js",
